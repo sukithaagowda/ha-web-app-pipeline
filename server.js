@@ -13,7 +13,7 @@ const server = http.createServer((req, res) => {
     return res.end('load done');
   }
   res.writeHead(200, { 'Content-Type': 'text/html' });
-  res.end('<h1>Highly available app on AWS</h1><p>Served by: ' + os.hostname() + '</p><p>Created by Sukitha Gowda</p>');
+  res.end('<h1>Highly available app on AWS</h1><p>Served by: ' + os.hostname() + '</p><p>Created by Sukitha Gowda -v2 deployed by pipeline</p>');
 });
 
 server.listen(8080, '0.0.0.0');
